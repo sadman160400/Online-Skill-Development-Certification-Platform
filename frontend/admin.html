@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Panel - Skill Platform</title>
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+
+<body>
+
+<div class="page-container">
+
+  <div class="dashboard-header">
+    <h1>Admin Panel</h1>
+
+    <div>
+      <a href="index.html" class="admin-btn secondary-btn" style="margin-right:10px;">
+        Home
+      </a>
+
+      <button class="logout-btn" onclick="logoutAdmin()">Logout</button>
+    </div>
+  </div>
+
+  <div class="admin-grid">
+
+    <div class="admin-card">
+      <h2>Create Course</h2>
+
+      <input type="text" id="courseTitle" placeholder="Course Title" class="admin-input" />
+      <textarea id="courseDescription" placeholder="Course Description" class="admin-input admin-textarea"></textarea>
+
+      <button class="admin-btn" onclick="createCourse()">Create Course</button>
+    </div>
+
+
+    <div class="admin-card">
+      <h2>Add Quiz Question</h2>
+
+      <input type="number" id="quizCourseId" placeholder="Course ID" class="admin-input" />
+      <textarea id="question" placeholder="Question" class="admin-input admin-textarea"></textarea>
+
+      <input type="text" id="optionA" placeholder="Option A" class="admin-input" />
+      <input type="text" id="optionB" placeholder="Option B" class="admin-input" />
+      <input type="text" id="optionC" placeholder="Option C" class="admin-input" />
+      <input type="text" id="optionD" placeholder="Option D" class="admin-input" />
+
+      <input type="text" id="correctAnswer" placeholder="Correct Answer (A/B/C/D)" class="admin-input" />
+
+      <button class="admin-btn" onclick="addQuiz()">Add Question</button>
+    </div>
+
+  </div>
+
+
+  <div class="admin-card admin-users-card">
+
+    <div class="users-header">
+      <h2>Users</h2>
+      <button class="admin-btn secondary-btn" onclick="loadUsers()">Load Users</button>
+    </div>
+
+    <div id="usersList" class="users-list"></div>
+
+  </div>
+
+
+  <div class="admin-card">
+
+    <h2>Courses</h2>
+    <button class="admin-btn secondary-btn" onclick="loadCourses()">Load Courses</button>
+
+    <div id="coursesList" class="users-list"></div>
+
+  </div>
+
+</div>
+
+<script src="../js/admin.js"></script>
+
+</body>
+</html>

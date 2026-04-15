@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Online Skill Development & Certification Platform</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f7fb;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #1e3a8a;
+      color: white;
+      padding: 18px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    header h1 {
+      font-size: 24px;
+    }
+
+    nav {
+      display: flex;
+      gap: 18px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    nav a,
+    nav button,
+    .user-greeting {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 15px;
+    }
+
+    nav button {
+      background: #ef4444;
+      border: none;
+      padding: 8px 14px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    nav button:hover {
+      background: #dc2626;
+    }
+
+    .hero {
+      padding: 70px 30px;
+      text-align: center;
+      background: linear-gradient(135deg, #dbeafe, #eff6ff);
+    }
+
+    .hero h2 {
+      font-size: 38px;
+      margin-bottom: 14px;
+      color: #1e3a8a;
+    }
+
+    .hero p {
+      max-width: 720px;
+      margin: 0 auto 24px;
+      color: #444;
+      font-size: 17px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .hero-buttons a,
+    .hero-buttons button {
+      background: #2563eb;
+      color: white;
+      border: none;
+      padding: 12px 22px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      text-decoration: none;
+      display: inline-block;
+    }
+
+    .hero-buttons a.secondary {
+      background: #0f172a;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: 40px auto;
+    }
+
+    .section-title {
+      font-size: 30px;
+      margin-bottom: 24px;
+      color: #1e3a8a;
+      text-align: center;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 24px;
+      border-radius: 14px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      color: #1f2937;
+      font-size: 24px;
+    }
+
+    .card p {
+      color: #555;
+      margin-bottom: 16px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #2563eb;
+      color: white;
+      padding: 10px 16px;
+      text-decoration: none;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+    }
+
+    .features {
+      margin-top: 50px;
+    }
+
+    .feature-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+    }
+
+    .feature-box {
+      background: white;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+      text-align: center;
+    }
+
+    .feature-box h4 {
+      color: #1e3a8a;
+      margin-bottom: 10px;
+      font-size: 20px;
+    }
+
+    .feature-box p {
+      color: #555;
+      font-size: 15px;
+    }
+
+    footer {
+      margin-top: 50px;
+      background: #0f172a;
+      color: white;
+      text-align: center;
+      padding: 18px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Skill Development Platform</h1>
+
+    <nav id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="courses.html">Courses</a>
+      <a href="login.html" id="loginNav">Login</a>
+      <a href="register.html" id="registerNav">Register</a>
+      <a href="dashboard.html" id="dashboardNav" style="display:none;">Dashboard</a>
+      <span id="userGreeting" class="user-greeting" style="display:none;"></span>
+      <button id="logoutBtn" style="display:none;">Logout</button>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Learn Skills. Take Quizzes. Earn Certificates.</h2>
+    <p>
+      An online learning platform where learners can register, explore courses, enroll,
+      complete quizzes, and receive certificates after successful course completion.
+    </p>
+
+    <div class="hero-buttons">
+      <a href="courses.html">Explore Courses</a>
+      <a href="login.html" class="secondary" id="loginHeroBtn">Login</a>
+      <a href="register.html" id="registerHeroBtn">Register</a>
+      <a href="dashboard.html" id="dashboardHeroBtn" style="display:none;">Go to Dashboard</a>
+    </div>
+  </section>
+
+  <div class="container">
+    <section id="courses">
+      <h2 class="section-title">Featured Courses</h2>
+
+      <div class="grid">
+        <div class="card">
+          <h3>JavaScript Basics</h3>
+          <p>Learn JavaScript fundamentals from scratch and build interactive web pages.</p>
+          <a class="btn" href="courses.html">View Courses</a>
+        </div>
+
+        <div class="card">
+          <h3>HTML & CSS Essentials</h3>
+          <p>Build clean, modern, and responsive web pages using HTML and CSS.</p>
+          <a class="btn" href="courses.html">View Courses</a>
+        </div>
+
+        <div class="card">
+          <h3>Node.js Backend</h3>
+          <p>Understand backend development with Node.js, Express, APIs, and MySQL.</p>
+          <a class="btn" href="courses.html">View Courses</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="features">
+      <h2 class="section-title">Platform Features</h2>
+
+      <div class="feature-list">
+        <div class="feature-box">
+          <h4>User Authentication</h4>
+          <p>Secure registration and login for both learners and admins.</p>
+        </div>
+
+        <div class="feature-box">
+          <h4>Course Enrollment</h4>
+          <p>Browse available courses and enroll in skill development programs.</p>
+        </div>
+
+        <div class="feature-box">
+          <h4>Quiz System</h4>
+          <p>Take quizzes after course completion and track results instantly.</p>
+        </div>
+
+        <div class="feature-box">
+          <h4>Certificates</h4>
+          <p>Generate and print certificates after successfully completing quizzes.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    <p>Online Skill Development & Certification Platform</p>
+  </footer>
+
+  <script>
+    const user = JSON.parse(localStorage.getItem("user") || "null");
+    const token = localStorage.getItem("token");
+
+    const loginNav = document.getElementById("loginNav");
+    const registerNav = document.getElementById("registerNav");
+    const dashboardNav = document.getElementById("dashboardNav");
+    const userGreeting = document.getElementById("userGreeting");
+    const logoutBtn = document.getElementById("logoutBtn");
+
+    const loginHeroBtn = document.getElementById("loginHeroBtn");
+    const registerHeroBtn = document.getElementById("registerHeroBtn");
+    const dashboardHeroBtn = document.getElementById("dashboardHeroBtn");
+
+    if (user && token) {
+      loginNav.style.display = "none";
+      registerNav.style.display = "none";
+
+      loginHeroBtn.style.display = "none";
+      registerHeroBtn.style.display = "none";
+
+      userGreeting.style.display = "inline";
+      userGreeting.textContent = `Welcome, ${user.name}`;
+
+      logoutBtn.style.display = "inline-block";
+
+      if (user.role === "admin") {
+        dashboardNav.href = "admin.html";
+        dashboardNav.textContent = "Admin Panel";
+
+        dashboardHeroBtn.href = "admin.html";
+        dashboardHeroBtn.textContent = "Go to Admin Panel";
+      } else {
+        dashboardNav.href = "dashboard.html";
+        dashboardNav.textContent = "Dashboard";
+
+        dashboardHeroBtn.href = "dashboard.html";
+        dashboardHeroBtn.textContent = "Go to Dashboard";
+      }
+
+      dashboardNav.style.display = "inline";
+      dashboardHeroBtn.style.display = "inline-block";
+    }
+
+    logoutBtn.addEventListener("click", () => {
+      localStorage.removeItem("token");
+      localStorage.removeItem("user");
+      window.location.href = "index.html";
+    });
+  </script>
+<!-- Floating Chat Icon -->
+<div id="chatFab">💬</div>
+
+<!-- Chatbox -->
+<div id="chatWidget">
+  <div id="chatTopBar">
+    <span>AI Learning Assistant</span>
+    <div>
+      <button id="chatMinBtn" type="button">—</button>
+      <button id="chatCloseBtn" type="button">×</button>
+    </div>
+  </div>
+
+  <div id="chatBody">
+    <div id="chatMessages">
+      <div class="bot-bubble">Hi! Ask me about courses, quizzes, certificates, or admin help.</div>
+    </div>
+
+    <div id="chatInputArea">
+      <input type="text" id="chatInput" placeholder="Type your message..." />
+      <button id="chatSendBtn" type="button">Send</button>
+    </div>
+  </div>
+</div>
+
+<script src="../js/chatbox.js"></script>
+
+</body>
+</html>

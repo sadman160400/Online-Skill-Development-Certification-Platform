@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <div class="page-container">
+
+    <div class="dashboard-header">
+      <h1>Dashboard</h1>
+
+      <div>
+        <a href="index.html" class="admin-btn secondary-btn" style="margin-right: 10px;">
+          Home
+        </a>
+
+        <button onclick="logout()" class="logout-btn">Logout</button>
+      </div>
+    </div>
+
+    <h2 id="welcomeText"></h2>
+
+    <h2 class="section-title">Featured Courses</h2>
+    <div id="featuredCourses" class="courses-grid">
+      Loading featured courses...
+    </div>
+
+    <h2 class="section-title">My Courses</h2>
+    <div id="myCourses" class="courses-grid">
+      Loading your courses...
+    </div>
+
+  </div>
+
+  <script src="../js/dashboard.js"></script>
+</body>
+</html>
